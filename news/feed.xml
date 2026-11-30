@@ -11,6 +11,24 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ausgabe 7 vom 30.11.: KI-Agenten beim Black Friday, Caching senkt KI-Kosten, Claude-API auf Rust umgestellt</title>
+      <description>Einkaufsagenten am Black Friday und ein Test mit gefälschten Angeboten, OpenRouter zeigt den Preisverfall pro Token durch Caching, Anthropic stellt die Claude-API auf Rust um und äußert sich zu Modellwechseln bei langen Aufgaben, dazu ein Pilot für Private Inference bei OpenAI (nur Berichte).
+Quellen:
+Die Agenten beim Black Friday (Andrew Luxem): https://andrewluxem.substack.com/p/the-agents-showed-up-for-black-friday
+Black Friday mit KI (Forbes): https://www.forbes.com/sites/pamdanziger/2026/11/29/first-ai-enabled-black-friday-results-in-fewer-store-shoppers-more-spending/
+Chatbots beim Black Friday, Lage in der EU (Notebookcheck): https://www.notebookcheck.net/Black-Friday-How-to-check-deals-from-ChatGPT-and-Gemini.1450536.0.html
+Preisverfall pro Token (OpenRouter): https://openrouter.ai/blog/insights/is-jevons-paradox-holding/
+KI-Tagesupdate 28. November (AdSimple): https://www.adsimple.at/ki-update-28-november-2026/
+Messages-API auf Rust (Anthropic): https://www.anthropic.com/research/migrating-api-to-rust
+Morning AI News 27. November (note.com): https://note.com/right_crab9040/n/n1e8b2daeba30
+Private Intelligence (VentureBeat): https://venturebeat.com/ai/openais-new-private-intelligence-targets-a-growing-enterprise-concern-who-can-see-your-ai-data/</description>
+      <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/news/episodes/ausgabe-007.mp3" length="4711319" type="audio/mpeg"/>
+      <guid isPermaLink="false">kloebels-ki-news-007</guid>
+      <pubDate>Mon, 30 Nov 2026 05:31:40 +0100</pubDate>
+      <itunes:duration>00:09:48</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+    </item>
+    <item>
       <title>Ausgabe 6 vom 26.11.: Neue ChatGPT-Adressen vor dem Black Friday, gemeinsame Nutzungsgrenzen in ChatGPT, Cloudflare-Suche für KI-Agenten</title>
       <description>OpenAI erweitert still die Adressliste für ChatGPT-Besuche auf Webseiten, ChatGPT legt Chat und Arbeit unter ein Nutzungskonto, Cloudflare macht Webseiten für KI-Agenten durchsuchbar, Gemini trennt die Einstellungen fürs Training, dazu Tabellen in Google Chat und Lernkarten in Gemini Notebook.
 Quellen:
