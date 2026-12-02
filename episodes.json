@@ -61,5 +61,12 @@
     "description": "Wie du erfundene Zahlen, Zitate und Fakten in KI-Antworten erkennst und mit einfachen Prüfroutinen und Schutzsätzen im Prompt vermeidest. Übung: einen KI-Text der letzten Tage gegen die Ausgangsdaten prüfen und zwei Schutzsätze ins Analyse-Projekt eintragen.",
     "file": "episodes/folge-009.mp3",
     "date": "2026-11-25T17:45:40+01:00"
+  },
+  {
+    "nr": 10,
+    "title": "Folge 10: Datenschutz und Kundendaten",
+    "description": "Was darf in die KI, was bleibt draußen? Mira und Jan erklären eine einfache Ampel für Kundendaten, den Unterschied zwischen privatem Konto und Geschäftstarif und wie man Tabellen, Mails und Screenshots vor dem Hochladen anonymisiert. Übung: KI-Einstellungen prüfen und eine echte Datei per Ampel einordnen und bereinigen.",
+    "file": "episodes/folge-010.mp3",
+    "date": "2026-12-02T05:19:52+01:00"
   }
 ]

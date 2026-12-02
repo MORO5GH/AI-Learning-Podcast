@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Folge 10: Datenschutz und Kundendaten</title>
+      <description>Was darf in die KI, was bleibt draußen? Mira und Jan erklären eine einfache Ampel für Kundendaten, den Unterschied zwischen privatem Konto und Geschäftstarif und wie man Tabellen, Mails und Screenshots vor dem Hochladen anonymisiert. Übung: KI-Einstellungen prüfen und eine echte Datei per Ampel einordnen und bereinigen.</description>
+      <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/episodes/folge-010.mp3" length="6842449" type="audio/mpeg"/>
+      <guid isPermaLink="false">ki-werkstatt-010</guid>
+      <pubDate>Wed, 02 Dec 2026 05:19:52 +0100</pubDate>
+      <itunes:duration>00:14:15</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+    </item>
+    <item>
       <title>Folge 9: Halluzinationen erkennen und vermeiden</title>
       <description>Wie du erfundene Zahlen, Zitate und Fakten in KI-Antworten erkennst und mit einfachen Prüfroutinen und Schutzsätzen im Prompt vermeidest. Übung: einen KI-Text der letzten Tage gegen die Ausgangsdaten prüfen und zwei Schutzsätze ins Analyse-Projekt eintragen.</description>
       <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/episodes/folge-009.mp3" length="7018331" type="audio/mpeg"/>
