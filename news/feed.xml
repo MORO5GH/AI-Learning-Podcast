@@ -11,6 +11,27 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ausgabe 8 vom 03.12.: ChatGPT Dots jetzt in Plus und in der EU, neue Claude-Projekte und Claude auf der Apple Watch, Anthropic widerlegt RSA-Gerücht</title>
+      <description>OpenAI bringt den Assistenten Dots in den Plus-Tarif und nach Europa, Claude erhält neue Projekte für Teams und eine Apple-Watch-App, Anthropic veröffentlicht Forschung zu quantensicherer Verschlüsselung statt eines RSA-Durchbruchs, Amazon stellt das offene Modell Ergo vor und baut mit OpenAI die Zusammenarbeit aus, dazu ein unbestätigter Bericht über Googles Suche als persönlicher Agent.
+Quellen:
+Dots für mehr Nutzer (OpenAI): https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
+Dots in ChatGPT Plus (TechCrunch): https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/
+Dots in der EU, Tarife und Grenzen (Pasquale Pillitteri): https://pasqualepillitteri.it/en/news/38589/chatgpt-dots-plus-uk-europe
+Projekte, Apple Watch, Monatsübersicht (Claude Release Notes): https://support.claude.com/en/articles/12138966-release-notes
+Team-Tarif mit gemeinsamer Oberfläche (Superpower Daily): https://superpowerdaily.com/posts/anthropic-sets-december-1-default-switch-to-combined-claude-chat-and-tasks-for-team-plans
+KI-gefundener Angriff auf quantensichere Verfahren (SecurityWeek): https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/
+Alte Firmware-Lücke von KI gefunden (The Hacker News): https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
+Amazon Ergo (TechCrunch): https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/
+OpenAI und AWS (OpenAI): https://openai.com/index/openai-aws-reinvent-2026
+Google-Suche als Agent, unbestätigt (The Decoder): https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/
+KI-Tagesüberblick 2. Dezember (Kill The AI): https://killtheai.com/news/top-10-ai-news-today-december-2-2026/</description>
+      <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/news/episodes/ausgabe-008.mp3" length="5185751" type="audio/mpeg"/>
+      <guid isPermaLink="false">kloebels-ki-news-008</guid>
+      <pubDate>Thu, 03 Dec 2026 05:31:35 +0100</pubDate>
+      <itunes:duration>00:10:48</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+    </item>
+    <item>
       <title>Ausgabe 7 vom 30.11.: KI-Agenten beim Black Friday, Caching senkt KI-Kosten, Claude-API auf Rust umgestellt</title>
       <description>Einkaufsagenten am Black Friday und ein Test mit gefälschten Angeboten, OpenRouter zeigt den Preisverfall pro Token durch Caching, Anthropic stellt die Claude-API auf Rust um und äußert sich zu Modellwechseln bei langen Aufgaben, dazu ein Pilot für Private Inference bei OpenAI (nur Berichte).
 Quellen:
