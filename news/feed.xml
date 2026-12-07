@@ -11,6 +11,24 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ausgabe 9 vom 07.12.: Anthropic und OpenAI warnen vor Schwächen in der Verschlüsselung, Custom GPTs laufen am 11. Dezember aus, Dateiprüfung in Claude Enterprise</title>
+      <description>Anthropic und OpenAI melden gemeinsam neu entdeckte Schwächen in der Internet-Verschlüsselung und ziehen ihre Umstellung vor, ChatGPT schaltet die Custom GPTs am 11. Dezember ab und macht Plugins direkt bearbeitbar, Claude Enterprise prüft hochgeladene Dateien, Claude Code schreibt CLAUDE.md, Microsoft bringt Transkription für zehn Cent pro Stunde, und Alibaba veröffentlicht das offene Modell Qwen4-35B-A3B.
+Quellen:
+Gemeinsame Erklärung zur Kryptografie (Anthropic): https://www.anthropic.com/news/joint-statement-cryptography
+Abschaltung der Custom GPTs (TechRepublic): https://www.techrepublic.com/article/news-chatgpt-custom-gpt-retirement-migration/
+ChatGPT-Änderungen vom 3. und 4. Dezember (Releasebot): https://releasebot.io/updates/openai/chatgpt
+Dateiprüfung für Claude Enterprise (Claude Changelog): https://claude.com/changelog/inference-hooks-check-uploaded-files
+Claude Code Desktop und CLAUDE.md (AI Compass): https://ashutoshai.com/ai-compass/2026/12/04/anthropic-claude-code-desktop-claude-md/
+Claude Science zieht in Claude ein (Venture Atlas): https://www.ventureatlas.org/news/2026-12-02-anthropic-claude-science-in-claude
+MAI Transcribe 2.5 (AI Weekly): https://aiweekly.co/alerts/microsoft-ships-mai-transcribe-25-at-010-per-hour-of-audio
+Qwen4-35B-A3B (AI Compass): https://ashutoshai.com/ai-compass/2026/12/03/qwen-qwen4-35b-a3b-open-multimodal-moe/</description>
+      <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/news/episodes/ausgabe-009.mp3" length="5313265" type="audio/mpeg"/>
+      <guid isPermaLink="false">kloebels-ki-news-009</guid>
+      <pubDate>Mon, 07 Dec 2026 05:31:25 +0100</pubDate>
+      <itunes:duration>00:11:04</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+    </item>
+    <item>
       <title>Ausgabe 8 vom 03.12.: ChatGPT Dots jetzt in Plus und in der EU, neue Claude-Projekte und Claude auf der Apple Watch, Anthropic widerlegt RSA-Gerücht</title>
       <description>OpenAI bringt den Assistenten Dots in den Plus-Tarif und nach Europa, Claude erhält neue Projekte für Teams und eine Apple-Watch-App, Anthropic veröffentlicht Forschung zu quantensicherer Verschlüsselung statt eines RSA-Durchbruchs, Amazon stellt das offene Modell Ergo vor und baut mit OpenAI die Zusammenarbeit aus, dazu ein unbestätigter Bericht über Googles Suche als persönlicher Agent.
 Quellen:
