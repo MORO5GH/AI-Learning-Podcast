@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Folge 11: Claude, ChatGPT und Gemini im Vergleich</title>
+      <description>Mira und Jan vergleichen die drei großen Assistenten: wofür Claude, ChatGPT und Gemini jeweils besonders taugen und was die Privat- und Firmentarife für deine Daten bedeuten. Übung: Trainings-Einstellungen prüfen und eine echte Aufgabe wortgleich in zwei Assistenten testen.</description>
+      <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/episodes/folge-011.mp3" length="6977053" type="audio/mpeg"/>
+      <guid isPermaLink="false">ki-werkstatt-011</guid>
+      <pubDate>Wed, 09 Dec 2026 05:24:18 +0100</pubDate>
+      <itunes:duration>00:14:32</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+    </item>
+    <item>
       <title>Folge 10: Datenschutz und Kundendaten</title>
       <description>Was darf in die KI, was bleibt draußen? Mira und Jan erklären eine einfache Ampel für Kundendaten, den Unterschied zwischen privatem Konto und Geschäftstarif und wie man Tabellen, Mails und Screenshots vor dem Hochladen anonymisiert. Übung: KI-Einstellungen prüfen und eine echte Datei per Ampel einordnen und bereinigen.</description>
       <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/episodes/folge-010.mp3" length="6842449" type="audio/mpeg"/>
