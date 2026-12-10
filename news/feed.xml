@@ -11,6 +11,27 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ausgabe 10 vom 10.12.: Googles Gemini-Agent für alle Firmen, Nano Banana 3 zerlegt Bilder in Ebenen, neue Claude-Regeln zur Verschlüsselung</title>
+      <description>Google öffnet seinen Gemini-Agenten samt Minis für Firmen jeder Größe, das Bildmodell Nano Banana 3 bearbeitet Bilder in Ebenen, Anthropic verbietet Claude-Angriffe auf Verschlüsselung, ChatGPT testet Anrufe durch Dots, Canva startet den Agenten Cora und Meta bringt das günstige Modell Muse Ember 1.1.
+Quellen:
+Gemini-Agent für alle Unternehmen (UC Today): https://uctoday.com/in-brief/google-opens-its-gemini-agent-to-businesses-of-every-size
+Gemini-Agent, Modelle und Verwaltung (Crypto Briefing): https://cryptobriefing.com/google-gemini-agent-business-global-rollout/
+Gemini Minis (Crypto Briefing): https://cryptobriefing.com/google-launches-gemini-minis-workspace/
+Nano Banana 3 und Canva Cora (Kill The AI): https://killtheai.com/news/top-10-ai-news-today-december-9-2026/
+Nano Banana 3, Funktionen (Picsart): https://picsart.com/es/ai-models/nano-banana-3/
+Nano Banana 3, Verfügbarkeit (Hello Growth): https://hellogrowth.ai/en/blog/ai-news-december-2026
+Claude-Regeln zur Kryptoanalyse (AP/BNN Bloomberg): https://www.bnnbloomberg.ca/markets/crypto/2026/12/08/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development/
+Was bei Claude erlaubt bleibt (Cybersecurity News): https://cybersecuritynews.com/claude-cryptography-safeguards/
+Dots testen Anrufe (AI Weekly): https://aiweekly.co/alerts/openai-tests-chatgpts-dots-agent-making-outbound-phone-calls
+Dots-Anrufe, Details (explainx): https://explainx.ai/blog/openai-dots-outbound-phone-calls-small-test-always-discloses-ai-december-2026
+Canva Cora und Muse Ember 1.1 (The Neuron): https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026</description>
+      <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/news/episodes/ausgabe-010.mp3" length="4997381" type="audio/mpeg"/>
+      <guid isPermaLink="false">kloebels-ki-news-010</guid>
+      <pubDate>Thu, 10 Dec 2026 05:30:52 +0100</pubDate>
+      <itunes:duration>00:10:24</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+    </item>
+    <item>
       <title>Ausgabe 9 vom 07.12.: Anthropic und OpenAI warnen vor Schwächen in der Verschlüsselung, Custom GPTs laufen am 11. Dezember aus, Dateiprüfung in Claude Enterprise</title>
       <description>Anthropic und OpenAI melden gemeinsam neu entdeckte Schwächen in der Internet-Verschlüsselung und ziehen ihre Umstellung vor, ChatGPT schaltet die Custom GPTs am 11. Dezember ab und macht Plugins direkt bearbeitbar, Claude Enterprise prüft hochgeladene Dateien, Claude Code schreibt CLAUDE.md, Microsoft bringt Transkription für zehn Cent pro Stunde, und Alibaba veröffentlicht das offene Modell Qwen4-35B-A3B.
 Quellen:
