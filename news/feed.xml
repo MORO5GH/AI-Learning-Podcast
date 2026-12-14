@@ -11,6 +11,29 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ausgabe 11 vom 14.12.: GPT-6.3 Astra versteht Ton und Video, Claude Duet für alle außer Europa, Plugins in der Gemini-App</title>
+      <description>OpenAI bringt GPT-6.3 Astra mit Audio- und Videoverständnis und Dauermodus in Codex, Claude Duet verlässt die Testphase (ohne EWR), Google startet Plugins in der Gemini-App und neue Transkriptionsmodelle, Metas Muse kommt in die EU und Microsoft setzt eine Frist für den Agentenschutz in Copilot Studio.
+Quellen:
+GPT-6.3 Astra (OpenAI): https://openai.com/index/introducing-gpt-6-3-astra/
+GPT-6.3 Astra, Altman-Zitat (Fortune): https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/
+GPT-6.3 Astra, Persistent Mode (VentureBeat): https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode
+Claude Duet ohne Warteliste (Claude Changelog): https://claude.com/changelog/claude-duet-out-of-research-preview
+Claude Duet, 150 Länder ohne EWR (Blogspan): https://www.blogspan.net/claude-duet-150-laender-ohne-ewr/
+Claude Duet, Details (The Rundown): https://www.therundown.ai/news/claude-duet-global-rollout
+Plugins in der Gemini-App (Google Workspace Updates): https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html
+Gemini Transcribe 1 (Google): https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+Gemini Transcribe, Preise (eWeek): https://www.eweek.com/news/google-gemini-transcribe-1-live-1/
+Muse-Integrationen (TechCrunch): https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/
+Muse in der EU (IT Brief): https://itbrief.co.uk/story/meta-adds-seven-connectors-to-muse-for-small-firms
+Copilot-Studio-Frist (Computerworld): https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html
+Gemini-API-Preise ab Januar (Releasebot): https://releasebot.io/updates/google/gemini-api</description>
+      <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/news/episodes/ausgabe-011.mp3" length="4590113" type="audio/mpeg"/>
+      <guid isPermaLink="false">kloebels-ki-news-011</guid>
+      <pubDate>Mon, 14 Dec 2026 05:32:24 +0100</pubDate>
+      <itunes:duration>00:09:33</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+    </item>
+    <item>
       <title>Ausgabe 10 vom 10.12.: Googles Gemini-Agent für alle Firmen, Nano Banana 3 zerlegt Bilder in Ebenen, neue Claude-Regeln zur Verschlüsselung</title>
       <description>Google öffnet seinen Gemini-Agenten samt Minis für Firmen jeder Größe, das Bildmodell Nano Banana 3 bearbeitet Bilder in Ebenen, Anthropic verbietet Claude-Angriffe auf Verschlüsselung, ChatGPT testet Anrufe durch Dots, Canva startet den Agenten Cora und Meta bringt das günstige Modell Muse Ember 1.1.
 Quellen:
