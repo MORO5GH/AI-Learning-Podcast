@@ -18,7 +18,7 @@ Einmal pro Woche (Mittwoch) ein Lehrplan-Thema. Aktuelle KI-Neuigkeiten gehören
 9. Halluzinationen in der Praxis erkennen und vermeiden: Prüfroutinen für Zahlen, Zitate, Fakten | erledigt (Folge 9, 2026-11-25)
 10. Datenschutz und Kundendaten: was in die KI darf, was nicht, und wie man anonymisiert | erledigt (Folge 10, 2026-12-02)
 11. Die großen Assistenten im Vergleich: Claude, ChatGPT, Gemini – Stärken und wann welcher (vorher recherchieren) | erledigt (Folge 11, 2026-12-09)
-12. Spezialwerkzeuge: Perplexity, NotebookLM und andere – wofür sie besser sind (vorher recherchieren) | offen
+12. Spezialwerkzeuge: Perplexity, NotebookLM und andere – wofür sie besser sind (vorher recherchieren) | erledigt (Folge 12, 2026-12-16)
 13. Was ist ein KI-Agent? Vom Chat zum Auftrag | offen
 14. Agenten sinnvoll beauftragen: Ziel, Grenzen, Zwischenstände, Kontrolle | offen
 15. Konnektoren: wie die KI auf Mail, Kalender, Drive, Slack zugreift, und was man dabei beachten muss | offen

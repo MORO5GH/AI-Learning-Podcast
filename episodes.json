@@ -75,5 +75,12 @@
     "description": "Mira und Jan vergleichen die drei großen Assistenten: wofür Claude, ChatGPT und Gemini jeweils besonders taugen und was die Privat- und Firmentarife für deine Daten bedeuten. Übung: Trainings-Einstellungen prüfen und eine echte Aufgabe wortgleich in zwei Assistenten testen.",
     "file": "episodes/folge-011.mp3",
     "date": "2026-12-09T05:24:18+01:00"
+  },
+  {
+    "nr": 12,
+    "title": "Folge 12: Spezialwerkzeuge: Perplexity, NotebookLM und DeepL",
+    "description": "Mira und Jan klären, wann sich Perplexity, NotebookLM (heißt jetzt Gemini Notebook) und DeepL neben dem Hauptassistenten lohnen, wie verlässlich die Quellenangaben sind und was mit deinen Daten passiert. Übung: zwei bis drei eigene Dokumente ins Notebook laden und mit drei Testfragen prüfen, darunter eine Fangfrage.",
+    "file": "episodes/folge-012.mp3",
+    "date": "2026-12-16T05:20:18+01:00"
   }
 ]
