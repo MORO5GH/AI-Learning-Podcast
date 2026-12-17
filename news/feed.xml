@@ -11,6 +11,34 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ausgabe 12 vom 17.12.: ChatGPT steuert den Mac mit Skydive, Gemini Decision 2 für Entscheidungen, Wurm in Programmier-Agenten</title>
+      <description>OpenAI bringt die Mac-Steuerung Skydive und legt Chat und Work in ChatGPT zusammen, Google startet das Entscheidungsmodell Gemini Decision 2, Claude Design zieht in Claude um, der Wurm AI-Hulud zielt auf Programmier-Agenten, und Gemini-Agent sowie Siri AI fehlen in Deutschland weiter.
+Quellen:
+Skydive (OpenAI): https://openai.com/index/meet-skydive/
+Skydive, Einordnung (The National): https://www.thenationalnews.com/future/technology/2026/12/15/openai-launches-skydive-as-fastest-way-for-ai-to-operate-a-computer/
+Chat und Work zusammengelegt (OpenAI Hilfe): https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt
+Gemeinsame Nutzungsgrenzen (OpenAI Hilfe): https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits
+Gemini Decision 2, Preis und Datenschutz (Data Studios): https://www.datastudios.org/post/google-gemini-decision-2-api-0-10-input-120-170-ms-latency
+Gemini Decision 2, Funktionen (ParthSkills): https://parthskills.com/blog/gemini-decision-2-features-pricing-benchmarks/
+Claude Design in Claude (Claude Changelog): https://claude.com/changelog/claude-design-built-into-claude
+Alte Design-Projekte umziehen (Claude Hilfe): https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude
+Chats in Projekte verschieben (Claude Changelog): https://claude.com/changelog/move-chats-into-projects
+Claude-Widgets (Releasebot): https://releasebot.io/updates/anthropic/claude
+AI-Hulud (The Outpost): https://theoutpost.ai/news-story/a-worm-that-infects-ai-coding-agents-through-their-own-config-files-is-spreading-on-github-35214/
+AI-Hulud, Details (explainx): https://www.explainx.ai/blog/ai-hulud-worm-agent-config-files-385-repos-claude-gemini-cursor-december-2026
+Gemini-Agent (The Next Web): https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses
+Gemini-Agent und Deutschland (Basic Tutorials): https://basic-tutorials.com/news/gemini-agent-googles-ai-agent-launches-in-the-gemini-app-germany-will-have-to-wait/
+iOS 27.3 und Siri AI in der EU (Mac Life): https://www.maclife.de/news/apple-veroeffentlicht-ios-273-macos-273-siri-ai-fehlt-eu-iphones-weiterhin-mac-life-100128046.html
+Siri AI ohne Deutsch (appletechnikblog): https://appletechnikblog.com/2026/12/16/siri-ai-in-der-eu-apple-verhandelt-deutschland-wartet/
+Claude Duet für Team-Konten (DataNorth): https://datanorth.ai/news/claude-duet-team-plans-not-eu
+Zapier-MCP-Preise (Zapier): https://zapier.com/pricing/rates</description>
+      <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/news/episodes/ausgabe-012.mp3" length="4658281" type="audio/mpeg"/>
+      <guid isPermaLink="false">kloebels-ki-news-012</guid>
+      <pubDate>Thu, 17 Dec 2026 05:35:26 +0100</pubDate>
+      <itunes:duration>00:09:42</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+    </item>
+    <item>
       <title>Ausgabe 11 vom 14.12.: GPT-6.3 Astra versteht Ton und Video, Claude Duet für alle außer Europa, Plugins in der Gemini-App</title>
       <description>OpenAI bringt GPT-6.3 Astra mit Audio- und Videoverständnis und Dauermodus in Codex, Claude Duet verlässt die Testphase (ohne EWR), Google startet Plugins in der Gemini-App und neue Transkriptionsmodelle, Metas Muse kommt in die EU und Microsoft setzt eine Frist für den Agentenschutz in Copilot Studio.
 Quellen:
