@@ -11,6 +11,28 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ausgabe 13 vom 21.12.: ChatGPT für Marketing, Claude diktiert mit Quick Write, Gemini Helium in Workspace</title>
+      <description>OpenAI startet ChatGPT für Marketing mit Anbindungen an HubSpot, Shopify und Co., Claude bekommt Diktieren, Live-Übersetzung und Dateien über Konnektoren, Google bringt Gemini Helium und neue Workspace-Abläufe, Skydive läuft unter Windows (Plus ohne EWR), Mistral zeigt offene Modelle und Meta nutzt Muse-Chats für Werbung.
+Quellen:
+ChatGPT für Marketing (OpenAI): https://openai.com/index/market-beyond-your-means/
+Claude Quick Write und Live-Übersetzung (PYMNTS): https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-adds-dictation-live-translation-features-claude/
+Claude Release Notes, Konnektoren und Skills (Releasebot): https://releasebot.io/updates/anthropic
+Sperre für Pretraining-Forschung (The Next Web): https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus
+Gemini Helium in Workspace (Google Workspace Updates): https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html
+Workspace-Studio-Abläufe (Google Workspace Updates): https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html
+Gemini-Agent in Workspace Business (Google Workspace Updates): https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html
+Skydive unter Windows (Nacionale): https://www.nacionale.com/en/articles/is-openai-skydive-on-windows-chatgpt-plus-free-trial-january-2
+GPT-Live-1.2 (OpenAI): https://openai.com/index/introducing-gpt-live-1-2/
+Mistral 5 Nano und Flash (Indian Express): https://indianexpress.com/article/technology/artificial-intelligence/mistral-unveils-2-new-ai-models-mistral-5-nano-and-flash-developed-with-nvidia-11011463/
+Muse-Chats für Werbung (The Decoder): https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/
+Zapier-MCP-Preise (Zapier): https://zapier.com/pricing/rates</description>
+      <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/news/episodes/ausgabe-013.mp3" length="4600065" type="audio/mpeg"/>
+      <guid isPermaLink="false">kloebels-ki-news-013</guid>
+      <pubDate>Mon, 21 Dec 2026 05:28:47 +0100</pubDate>
+      <itunes:duration>00:09:34</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+    </item>
+    <item>
       <title>Ausgabe 12 vom 17.12.: ChatGPT steuert den Mac mit Skydive, Gemini Decision 2 für Entscheidungen, Wurm in Programmier-Agenten</title>
       <description>OpenAI bringt die Mac-Steuerung Skydive und legt Chat und Work in ChatGPT zusammen, Google startet das Entscheidungsmodell Gemini Decision 2, Claude Design zieht in Claude um, der Wurm AI-Hulud zielt auf Programmier-Agenten, und Gemini-Agent sowie Siri AI fehlen in Deutschland weiter.
 Quellen:
