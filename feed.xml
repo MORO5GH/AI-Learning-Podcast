@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Folge 13: Was ist ein KI-Agent? Vom Chat zum Auftrag</title>
+      <description>Was einen KI-Agenten vom normalen Chat unterscheidet: dasselbe Modell, dazu Werkzeuge und eine Schleife aus Überlegen, Handeln und Nachschauen, mit Beispielen vom Feed-Check bis zur Umsatzanalyse und den typischen Haken. Übung: eine kleine Rechercheaufgabe als Auftrag mit Ziel, Quellen und Verhalten bei Lücken formulieren, Claude bei der Arbeit zuschauen und notieren, was im Auftrag gefehlt hat.</description>
+      <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/episodes/folge-013.mp3" length="6439072" type="audio/mpeg"/>
+      <guid isPermaLink="false">ki-werkstatt-013</guid>
+      <pubDate>Wed, 23 Dec 2026 05:20:05 +0100</pubDate>
+      <itunes:duration>00:13:24</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+    </item>
+    <item>
       <title>Folge 12: Spezialwerkzeuge: Perplexity, NotebookLM und DeepL</title>
       <description>Mira und Jan klären, wann sich Perplexity, NotebookLM (heißt jetzt Gemini Notebook) und DeepL neben dem Hauptassistenten lohnen, wie verlässlich die Quellenangaben sind und was mit deinen Daten passiert. Übung: zwei bis drei eigene Dokumente ins Notebook laden und mit drei Testfragen prüfen, darunter eine Fangfrage.</description>
       <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/episodes/folge-012.mp3" length="7035624" type="audio/mpeg"/>

@@ -82,5 +82,12 @@
     "description": "Mira und Jan klären, wann sich Perplexity, NotebookLM (heißt jetzt Gemini Notebook) und DeepL neben dem Hauptassistenten lohnen, wie verlässlich die Quellenangaben sind und was mit deinen Daten passiert. Übung: zwei bis drei eigene Dokumente ins Notebook laden und mit drei Testfragen prüfen, darunter eine Fangfrage.",
     "file": "episodes/folge-012.mp3",
     "date": "2026-12-16T05:20:18+01:00"
+  },
+  {
+    "nr": 13,
+    "title": "Folge 13: Was ist ein KI-Agent? Vom Chat zum Auftrag",
+    "description": "Was einen KI-Agenten vom normalen Chat unterscheidet: dasselbe Modell, dazu Werkzeuge und eine Schleife aus Überlegen, Handeln und Nachschauen, mit Beispielen vom Feed-Check bis zur Umsatzanalyse und den typischen Haken. Übung: eine kleine Rechercheaufgabe als Auftrag mit Ziel, Quellen und Verhalten bei Lücken formulieren, Claude bei der Arbeit zuschauen und notieren, was im Auftrag gefehlt hat.",
+    "file": "episodes/folge-013.mp3",
+    "date": "2026-12-23T05:20:05+01:00"
   }
 ]
