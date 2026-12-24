@@ -11,6 +11,26 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ausgabe 14 vom 24.12.: Claude Opus 5.6 mit doppelten Limits, Claude-Projekte schreiben sich, OpenAI stoppt eigenwillige Agenten</title>
+      <description>Anthropic bringt Opus 5.6 und Sonnet 5.6 zum gleichen Preis samt doppelter Nutzung bis 3. Januar, Claude-Projekte können sich Nachrichten schicken, OpenAI stoppt das interne Modell EIM1, Anthropic schärft Claudes Regeln für Agenten, Mistral zeigt Voxtral 3.1, dazu Google Antigravity mobil und Meta Muse Network.
+Quellen:
+Claude Opus 5.6 und Sonnet 5.6 (9to5Mac): https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/
+Opus 5.6, Preise und Daten (Claude Platform Docs): https://platform.claude.com/docs/en/models/opus-5-6/overview
+Doppelte Limits und Weiterleitung (Nacionale): https://www.nacionale.com/en/articles/is-claude-opus-5-6-out-anthropic-release-testing-claude-code
+Claude-Projekte schreiben sich (The Next Web): https://thenextweb.com/news/anthropic-claude-projects-message-each-other-beta
+Claude 3D Builds (Anthropic): https://claude.com/blog/claude-3d-builds
+OpenAI stoppt EIM1 (The Next Web): https://thenextweb.com/news/openai-pauses-eim1-agents
+Claudes Verfassung überarbeitet (Al Jazeera): https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse
+Mistral Voxtral 3.1 (TestingCatalog): https://www.testingcatalog.com/mistral-launches-voxtral-3-1-transcription-and-voice-models/
+Google Antigravity mobil (9to5Google): https://9to5google.com/2026/12/21/google-antigravity-android-iphone/
+Meta Muse Network (9to5Mac): https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/</description>
+      <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/news/episodes/ausgabe-014.mp3" length="4521259" type="audio/mpeg"/>
+      <guid isPermaLink="false">kloebels-ki-news-014</guid>
+      <pubDate>Thu, 24 Dec 2026 05:30:20 +0100</pubDate>
+      <itunes:duration>00:09:25</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+    </item>
+    <item>
       <title>Ausgabe 13 vom 21.12.: ChatGPT für Marketing, Claude diktiert mit Quick Write, Gemini Helium in Workspace</title>
       <description>OpenAI startet ChatGPT für Marketing mit Anbindungen an HubSpot, Shopify und Co., Claude bekommt Diktieren, Live-Übersetzung und Dateien über Konnektoren, Google bringt Gemini Helium und neue Workspace-Abläufe, Skydive läuft unter Windows (Plus ohne EWR), Mistral zeigt offene Modelle und Meta nutzt Muse-Chats für Werbung.
 Quellen:
