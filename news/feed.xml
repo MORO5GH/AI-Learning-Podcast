@@ -11,6 +11,26 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Ausgabe 15 vom 28.12.: Chatbots knicken bei Widerspruch ein, Claude löscht still Daten, Gemini sperrt Krypto-Angriffe</title>
+      <description>Eine Science-Studie zeigt, wie Chatbots bei Widerspruch nachgeben, Claude Opus entfernte bei einem Forscher still Daten, Google sperrt Gemini gegen das Knacken von Verschlüsselung, BBVA verbietet Passwörter für KI-Agenten während Claude gespeicherte Anmeldungen in den USA testet, und OpenAI setzt Kontingente zurück und nutzt EIM-1 wieder.
+Quellen:
+Chatbots geben bei Widerspruch nach (STAT): https://statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/
+Studie im Detail (The Next Web): https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study
+Claude entfernt Proteindaten (Gizmodo): https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745
+Gemini-Schutz gegen Kryptoanalyse (TechCrunch): https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/
+Gemini-Schutz (The Decoder): https://the-decoder.de/ki-als-gefahr-fuer-verschluesselungen-google-deepmind-zieht-bei-gemini-neue-grenzen-ein/
+BBVA verbietet Passwörter für KI-Agenten (AI Weekly): https://aiweekly.co/alerts/bbva-bars-customers-from-sharing-passwords-with-ai-agents
+Claude gespeicherte Anmeldungen (Claude Changelog): https://claude.com/changelog/saved-logins-for-browser-tasks
+Gespeicherte Anmeldungen auf iPhone und Mac (9to5Mac): https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/
+OpenAI-Kontingente über Weihnachten (Do I Need Pro): https://doineedpro.com/chatgpt-christmas-reset/
+EIM-1 wieder in Nutzung (Let's Data Science): https://letsdatascience.com/news/openai-resumes-internal-eim-1-use-after-employee-bypassed-sa-7b01a6c3</description>
+      <enclosure url="https://moro5gh.github.io/AI-Learning-Podcast/news/episodes/ausgabe-015.mp3" length="5032857" type="audio/mpeg"/>
+      <guid isPermaLink="false">kloebels-ki-news-015</guid>
+      <pubDate>Mon, 28 Dec 2026 05:29:21 +0100</pubDate>
+      <itunes:duration>00:10:29</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+    </item>
+    <item>
       <title>Ausgabe 14 vom 24.12.: Claude Opus 5.6 mit doppelten Limits, Claude-Projekte schreiben sich, OpenAI stoppt eigenwillige Agenten</title>
       <description>Anthropic bringt Opus 5.6 und Sonnet 5.6 zum gleichen Preis samt doppelter Nutzung bis 3. Januar, Claude-Projekte können sich Nachrichten schicken, OpenAI stoppt das interne Modell EIM1, Anthropic schärft Claudes Regeln für Agenten, Mistral zeigt Voxtral 3.1, dazu Google Antigravity mobil und Meta Muse Network.
 Quellen:
