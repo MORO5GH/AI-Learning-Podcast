@@ -89,5 +89,12 @@
     "description": "Was einen KI-Agenten vom normalen Chat unterscheidet: dasselbe Modell, dazu Werkzeuge und eine Schleife aus Überlegen, Handeln und Nachschauen, mit Beispielen vom Feed-Check bis zur Umsatzanalyse und den typischen Haken. Übung: eine kleine Rechercheaufgabe als Auftrag mit Ziel, Quellen und Verhalten bei Lücken formulieren, Claude bei der Arbeit zuschauen und notieren, was im Auftrag gefehlt hat.",
     "file": "episodes/folge-013.mp3",
     "date": "2026-12-23T05:20:05+01:00"
+  },
+  {
+    "nr": 14,
+    "title": "Folge 14: Agenten sinnvoll beauftragen",
+    "description": "Wie man einem KI-Agenten einen Auftrag gibt, nach dem man ihn wirklich allein lassen kann: Ziel mit Fertig-Satz, Material, Grenzen, Zwischenstände und eingebaute Kontrolle, erklärt am Auftrag für diesen Podcast. Übung: einen eigenen Auftrag in vier Sätzen neu schreiben und das Ergebnis mit dem alten vergleichen.",
+    "file": "episodes/folge-014.mp3",
+    "date": "2026-12-30T05:20:36+01:00"
   }
 ]

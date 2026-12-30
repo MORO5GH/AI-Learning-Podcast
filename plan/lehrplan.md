@@ -20,7 +20,7 @@ Einmal pro Woche (Mittwoch) ein Lehrplan-Thema. Aktuelle KI-Neuigkeiten gehören
 11. Die großen Assistenten im Vergleich: Claude, ChatGPT, Gemini – Stärken und wann welcher (vorher recherchieren) | erledigt (Folge 11, 2026-12-09)
 12. Spezialwerkzeuge: Perplexity, NotebookLM und andere – wofür sie besser sind (vorher recherchieren) | erledigt (Folge 12, 2026-12-16)
 13. Was ist ein KI-Agent? Vom Chat zum Auftrag | erledigt (Folge 13, 2026-12-23)
-14. Agenten sinnvoll beauftragen: Ziel, Grenzen, Zwischenstände, Kontrolle | offen
+14. Agenten sinnvoll beauftragen: Ziel, Grenzen, Zwischenstände, Kontrolle | erledigt (Folge 14, 2026-12-30)
 15. Konnektoren: wie die KI auf Mail, Kalender, Drive, Slack zugreift, und was man dabei beachten muss | offen
 16. Geplante Aufgaben: wiederkehrende Abläufe von der KI erledigen lassen (Beispiel: dieser Podcast) | offen
 17. Zapier und KI: Automatisierungen mit KI-Schritten, wann Zapier, wann ein Agent | offen
